@@ -12,7 +12,7 @@
 * The database will be seeded with all the available spots to choose from and layered as pins on a map.
 * All users will be able to see spots
 * Each spot will contain these weather properties:
-> Wave height at spot
+> Wave height at spot \n
 > Swell height in the area (based on swell direction)
 > Longitude and Latitude of the spot
 > Air Temperature
