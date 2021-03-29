@@ -14,16 +14,20 @@
 * Each spot will contain these weather properties:
 > Wave height at spot
 ***
-
 > Swell height in the area (based on swell direction)
 ***
-
 > Longitude and Latitude of the spot
+***
 > Air Temperature
+***
 > Water Temperature
+***
 > UV index
+***
 > Wind data
+***
 > Tide data
+***
 > Photos of spot
 
 # 4. Adding spot to profile feed
