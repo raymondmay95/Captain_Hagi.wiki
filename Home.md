@@ -1,4 +1,4 @@
-# Welcome to Passport wiki! ![](data-background-iframe=https://paragonguides.com/wp-content/uploads/2013/06/surfer.png)
+# Welcome to Passport wiki! ![](data-background=https://paragonguides.com/wp-content/uploads/2013/06/surfer.png)
 
 ## [Feature List](./feature-list)
 List of features needed for the minimum viable product, MVP
