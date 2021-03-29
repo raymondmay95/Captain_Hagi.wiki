@@ -1,3 +1,4 @@
+![logo](https://cdn2.iconfinder.com/data/icons/weather-34/512/Cloud_9-512.png)
 # Welcome to Passport wiki!
 
 ## [Feature List](./feature-list)
