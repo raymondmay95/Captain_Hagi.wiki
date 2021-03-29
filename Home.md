@@ -1,4 +1,3 @@
-<div></div>
 # Welcome to Passport wiki!
 
 ## [Feature List](./feature-list)
