@@ -1,4 +1,4 @@
-## A background page {data-background-iframe="https://paragonguides.com/wp-content/uploads/2013/06/surfer.png"}
+{data-background-iframe="https://paragonguides.com/wp-content/uploads/2013/06/surfer.png"}
 # Welcome to Passport wiki!
 
 ## [Feature List](./feature-list)
