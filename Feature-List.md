@@ -12,23 +12,23 @@
 * The database will be seeded with all the available spots to choose from and layered as pins on a map.
 * All users will be able to see spots
 * Each spot will contain these weather properties:
- > Wave height at spot
+ ### Wave height at spot
  ***
- > Swell height in the area (based on swell direction)
+ ### Swell height in the area (based on swell direction)
  ***
- > Longitude and Latitude of the spot
+ ### Longitude and Latitude of the spot
  ***
- > Air Temperature
+ ### Air Temperature
  ***
- > Water Temperature
+ ### Water Temperature
  ***
- > UV index
+ ### UV index
  ***
- > Wind data
+ ### Wind data
  ***
- > Tide data
+ ### Tide data
  ***
- > Photos of spot
+ ### Photos of spot
 
 # 4. Adding spot to profile feed
 * Logged in users can add a spot to there profile feed for quicker access to weather repots.
