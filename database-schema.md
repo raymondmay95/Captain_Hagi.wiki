@@ -1,1 +1,1 @@
-![Database Schema Diagram](https://github.com/raymondmay95/Captain_Hagi/blob/react-express/backend/db/schema/captain_hagi.png?raw=true)
+![Database Schema Diagram](https://github.com/raymondmay95/Captain_Hagi/blob/master/schema/captain_hagi.png?raw=true)
